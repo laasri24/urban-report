@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanReport — Traitement des Signalements</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-content">
+            <div class="logo">Urban<span>Report</span></div>
+            <span class="nav-tag">Espace Intervention</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filter-bar">
+            <label for="filtreService">Filtrer par service compétent :</label>
+            <select id="filtreService" onchange="afficherSignalements()">
+                <option value="">Tous les services</option>
+                <option value="NON_AFFECTE">Non affectés</option>
+                <option value="VOIRIE">Service Voirie</option>
+                <option value="ECLAIRAGE">Service Éclairage</option>
+                <option value="PROPRETE">Service Propreté</option>
+                <option value="ESPACES_VERTS">Espaces Verts</option>
+            </select>
+        </div>
+
+        <div id="liste"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
